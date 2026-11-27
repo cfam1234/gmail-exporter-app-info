@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Gmail Exporter</title>
+<style>body{font:18px/1.65 system-ui,sans-serif;max-width:760px;margin:64px auto;padding:0 24px;color:#182335}a{color:#1556b0}h1,h2{line-height:1.2}</style>
+<main><p><a href="index.html">Gmail Exporter</a></p><h1>Privacy policy</h1><p>Last updated: November 27, 2026</p>
+<h2>Purpose and information accessed</h2>
+<p>Gmail Exporter is a personal, self-hosted Gmail-to-Google-Drive ingestion tool. With the account owner's authorization, it reads received email messages, including sender and recipient information, subjects, timestamps, labels, message bodies, message identifiers, and attachment metadata. Attachment binaries are not downloaded by default.</p>
+<h2>How information is used and stored</h2>
+<p>Information is used to create full email exports and manifests in the owner's Google Drive and to maintain a local SQLite cache, retry queue, and execution history. Date manifests contain email titles, senders, and timestamps. The tool uses Gmail read-only access and the Drive file scope; it does not request spreadsheet-editing permissions or send emails.</p>
+<p>OAuth credentials are stored separately in the owner's local secrets directory and are not included in exported JSON files. Application storage and backups contain sensitive information and must be protected by the owner using access restrictions and appropriate disk or backup encryption. The application does not itself encrypt the SQLite cache or OAuth files.</p>
+<h2>Sharing and downstream use</h2>
+<p>The exporter transfers email data to Google Drive through Google APIs. It does not sell email information, use it for advertising, or process it with an AI model. The owner controls any subsequent sharing of Drive files or use of exports with other tools, including connected AI workflows. Those separate services have their own privacy policies.</p>
+<p>The application's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+<h2>Retention, revocation, and deletion</h2>
+<p>Exports, historical copies, local checkpoints, and backups remain until the owner deletes them. The exporter does not automatically delete historical exports. The owner can revoke the application's access in Google Account settings at any time. Revocation prevents further API access but does not remove existing Drive files, local cached data, or backups. The owner can remove those copies directly from their respective storage locations.</p>
+<h2>This information website</h2>
+<p>These static pages do not accept email uploads or account credentials and do not include advertising or analytics scripts. The hosting provider may process ordinary request information to serve the pages under its own policies.</p>
+<h2>Contact</h2><p>Questions: <a href="mailto:christopher.familusi@gmail.com">christopher.familusi@gmail.com</a>.</p>
+</main></html>

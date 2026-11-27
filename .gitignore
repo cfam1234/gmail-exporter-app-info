@@ -1,0 +1,10 @@
+# This repository is PUBLIC. Never store application state or credentials here.
+.env
+secrets/
+data/
+*.json
+*.sqlite*
+*.db
+*.log
+*.pem
+*.key
